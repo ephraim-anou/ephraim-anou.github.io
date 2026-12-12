@@ -188,10 +188,10 @@ const REALISATIONS = [
     titre: "Projet AutoLoc – modélisation et architecture N-tiers",
     lieu: "Cours de conception – projet fil rouge",
     periode: "2026",
-    contexte: "Projet fil rouge d'une agence de location de véhicules : modélisation de l'application et choix d'architecture.",
-    actions: ["Diagrammes de cas d'utilisation, de séquence et de déploiement", "Étude d'une architecture N-tiers"],
-    technos: ["UML", "Architecture N-tiers", "SQL"],
-    productions: [],
+    contexte: "Projet fil rouge d'une agence de location de véhicules : une API REST, un site web client et une base PostgreSQL, organisés en architecture N-tiers.",
+    actions: ["Diagrammes de cas d'utilisation, de séquence et de déploiement", "API REST Spring Boot : véhicules, réservations, comptes clients sécurisés par JWT, API partenaire avec clé", "Base PostgreSQL versionnée avec Flyway : procédures stockées, curseurs et déclencheurs", "Site web Next.js de consultation et de réservation"],
+    technos: ["Java", "Spring Boot", "JWT", "Next.js", "PostgreSQL", "Flyway", "UML"],
+    productions: [{ nom: "Code source sur GitHub", lien: "https://github.com/ephraim-anou/autoloc" }],
     comp: [3]
   },
   {
