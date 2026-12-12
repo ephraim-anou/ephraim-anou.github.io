@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio E5 – Ephraïm Anou</title>
+<meta name="claude:search" content="Portfolio d'étudiant en BTS SIO option SLAM préparé pour l'épreuve orale E5. On y parcourt le parcours de formation, les deux stages, les réalisations professionnelles avec leurs compétences, la veille technologique et le tableau de synthèse. Site sobre sur fond blanc avec titres à empattement et accents bleu outremer, proche d'un CV en ligne ou d'un book professionnel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="me" href="#accueil">Ephraïm Anou</a>
+    <nav aria-label="Sections">
+      <a href="#parcours">Parcours</a>
+      <a href="#stages">Stages</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#veille">Veille</a>
+      <a href="#documents">Documents</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <h1>Ephraïm Anou</h1>
+      <p class="role">Étudiant en BTS SIO, option SLAM (développement d'applications) – Lycée Auguste Blanqui, Saint-Ouen-sur-Seine</p>
+      <p>Après un bac pro en communication visuelle et une formation en montage vidéo, je me suis orienté vers le développement. Ce portfolio présente mes deux stages et les projets réalisés en formation, avec les compétences de l'épreuve E5 que chacun mobilise.</p>
+      <div class="cta">
+        <a class="btn" href="#realisations">Voir les réalisations</a>
+        <a class="btn alt" href="docs/tableau-synthese.pdf">Tableau de synthèse</a>
+        <a class="btn alt" href="docs/cv.pdf">CV</a>
+      </div>
+    </div>
+    <div class="cover">
+      <div class="meta">
+        <div><b class="big" id="nReal"></b><span>réalisations</span></div>
+        <div><b class="big">2</b><span>stages</span></div>
+        <div><b class="big" id="nComp"></b><span>compétences couvertes</span></div>
+      </div>
+      <div class="scroll"><table class="mx" id="matrix"></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="parcours">
+  <div class="wrap">
+    <h2>Parcours</h2>
+    <p class="lead">De la création graphique au développement d'applications.</p>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<section id="stages">
+  <div class="wrap">
+    <h2>Stages</h2>
+    <p class="lead">Deux périodes en entreprise, au cœur du parcours de professionnalisation.</p>
+    <article class="s1">
+      <div class="s1-txt">
+        <div class="when">1re année · 18 mai – 26 juin 2026 · 5 semaines</div>
+        <h3>ACT-ON GROUP, service informatique interne</h3>
+        <p>ACT-ON GROUP est un cabinet de conseil en ressources humaines et en systèmes d'information RH (SIRH), créé en 2001, qui compte plus de 600 collaborateurs. Son siège est à Neuilly-sur-Seine, avec des agences à Lille, Lyon et Nantes.</p>
+        <p>J'ai été intégré à l'équipe qui gère le parc de postes et le support pour tous les sites du groupe en France. L'environnement est entièrement cloud : comptes Microsoft Entra ID, Microsoft 365, chiffrement BitLocker et double authentification.</p>
+        <div class="kpis">
+          <div><b>72</b><span>postes préparés ou prêtés par l'équipe sur la période</span></div>
+          <div><b>110</b><span>postes suivis dans la campagne de leasing de juin</span></div>
+          <div><b>≈ 15</b><span>remises de matériel assurées personnellement</span></div>
+          <div><b>2 h → 45 min</b><span>temps de préparation d'un poste avec le déploiement automatisé</span></div>
+        </div>
+        <h4>Réalisations de ce stage</h4>
+        <ul class="links" id="s1links"></ul>
+        <p><a class="btn" href="docs/rapport-stage-1.pdf">Rapport de stage (PDF)</a> <a class="btn alt" href="docs/attestation-stage-1.pdf">Attestation de stage</a></p>
+      </div>
+      <div class="gal" id="gal1"></div>
+    </article>
+    <article class="stage card s2">
+      <div class="when">2e année · 4 janvier – 5 février 2027 · 5 semaines</div>
+      <h3>Université d'Évry Paris-Saclay</h3>
+      <p>Cette partie sera remplie pendant et après le stage : missions, captures, problèmes résolus. <a href="#stage2">Voir la fiche du stage</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="realisations">
+  <div class="wrap">
+    <h2>Réalisations professionnelles</h2>
+    <p class="lead">Chaque fiche précise le contexte, ce que j'ai fait, les outils et les compétences mobilisées.</p>
+    <div class="filters" id="filters"></div>
+    <div class="reals" id="reals"></div>
+  </div>
+</section>
+
+<section id="veille">
+  <div class="wrap">
+    <h2>Veille technologique</h2>
+    <p class="lead">Sujet suivi : <span class="todo">À choisir</span></p>
+    <div class="two">
+      <div class="card"><h3>Pourquoi ce sujet</h3><p>Lien avec l'option SLAM et avec mes stages. <span class="todo">À compléter</span></p></div>
+      <div class="card"><h3>Sources et outils</h3><p>Sites spécialisés, newsletters, flux RSS, alertes. <span class="todo">À compléter</span></p></div>
+      <div class="card"><h3>Ce que j'en retiens</h3><p>Synthèse des articles marquants, avec leur date. <span class="todo">À compléter</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="documents">
+  <div class="wrap">
+    <h2>Documents</h2>
+    <div class="two">
+      <a class="card" href="docs/tableau-synthese.pdf"><h3>Tableau de synthèse E5</h3><p>Récapitulatif officiel de toutes les réalisations.</p></a>
+      <a class="card" href="docs/cv.pdf"><h3>Curriculum vitæ</h3><p>Formation, expériences et compétences.</p></a>
+      <a class="card" href="docs/rapport-stage-1.pdf"><h3>Rapport de stage – 1re année</h3><p>ACT-ON GROUP, 18 mai – 26 juin 2026.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>E-mail : <a href="mailto:ephraimanou@gmail.com">ephraimanou@gmail.com</a> · GitHub : <span class="todo">À compléter</span> · LinkedIn : <span class="todo">À compléter</span></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Ephraïm Anou · BTS SIO SLAM · Lycée Auguste Blanqui · Session 2027</div></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
