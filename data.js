@@ -174,7 +174,7 @@ const REALISATIONS = [
     contexte: "Conception et mise en ligne d'un site présentant mon parcours et mes réalisations pour l'épreuve E5.",
     actions: ["Maquette et charte graphique", "Intégration HTML / CSS / JavaScript", "Versionnement avec Git et mise en ligne"],
     technos: ["HTML", "CSS", "JavaScript", "Git"],
-    productions: [],
+    productions: [{ nom: "Code source sur GitHub", lien: "https://github.com/ephraim-anou/ephraim-anou.github.io" }],
     comp: [2, 5]
   },
   {
