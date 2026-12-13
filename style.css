@@ -41,9 +41,9 @@ nav a:hover{color:var(--blue);background:var(--blue-soft)}
 .figures dt{font-family:Spectral,serif;font-size:38px;line-height:1;color:var(--blue)}
 .figures dd{margin:6px 0 0;font-size:14px;color:var(--soft)}
 .hero-img{margin:0}
-.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.hero-img img{width:100%;height:min(62vh,540px);object-fit:cover;border-radius:14px}
 .hero-img figcaption{font-size:14px;color:var(--soft);margin-top:10px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero-img img{aspect-ratio:16/10}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero-img img{height:auto;aspect-ratio:16/10}}
 @media(max-width:560px){.figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Parcours */
