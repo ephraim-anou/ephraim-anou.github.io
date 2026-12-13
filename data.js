@@ -168,10 +168,10 @@ const REALISATIONS = [
   {
     id: "portfolio",
     cadre: "Formation",
-    titre: "Création de ce portfolio en ligne",
+    titre: "Création de mon portfolio en ligne",
     lieu: "Projet personnel",
     periode: "2026 – 2027",
-    contexte: "Conception et mise en ligne d'un site présentant mon parcours et mes réalisations pour l'épreuve E5.",
+    contexte: "Conception et mise en ligne d'un site qui présente mon parcours, mes stages et mes projets.",
     actions: ["Maquette et charte graphique", "Intégration HTML / CSS / JavaScript", "Versionnement avec Git et mise en ligne"],
     technos: ["HTML", "CSS", "JavaScript", "Git"],
     productions: [{ nom: "Code source sur GitHub", lien: "https://github.com/ephraim-anou/ephraim-anou.github.io" }],

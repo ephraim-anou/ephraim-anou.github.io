@@ -1,6 +1,6 @@
-# Portfolio BTS SIO – Ephraïm Anou
+# Portfolio – Ephraïm Anou
 
-Portfolio présenté pour l'épreuve E5 du BTS SIO (option SLAM) : parcours, stages, réalisations professionnelles et compétences.
+Mon portfolio de développeur d'applications : parcours, stages, projets, compétences et veille technologique.
 
 **Voir le site :** https://ephraim-anou.github.io
 
