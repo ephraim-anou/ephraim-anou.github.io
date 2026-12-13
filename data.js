@@ -138,6 +138,22 @@ const REALISATIONS = [
     comp: [3]
   },
   {
+    id: "interact",
+    cadre: "Formation",
+    titre: "InterAct : gestion des interventions techniques",
+    lieu: "Projet BTS SIO – entreprise fictive TechLine",
+    periode: "Février – avril 2026",
+    contexte: "Application web qui permet de suivre les clients, les techniciens et les interventions d'une entreprise de maintenance.",
+    actions: [
+      "Pages de gestion des clients, des techniciens et des interventions (liste, fiche, création, suppression)",
+      "Suivi du statut de chaque intervention : planifiée, en cours, terminée, annulée",
+      "Architecture en couches : contrôleurs, services, dépôts JPA et pages Thymeleaf"
+    ],
+    technos: ["Java", "Kotlin", "Spring Boot", "Thymeleaf", "JPA", "H2"],
+    productions: [{ nom: "Code source sur GitHub", lien: "https://github.com/ephraim-anou/interact-etudiants" }],
+    comp: [4]
+  },
+  {
     id: "infra-virtu",
     cadre: "Formation",
     titre: "Infrastructure de serveurs virtualisée",
