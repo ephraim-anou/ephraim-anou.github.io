@@ -48,6 +48,10 @@
     reals.querySelectorAll("details").forEach(d => d.hidden = b.textContent !== "Tout" && d.dataset.cadre !== b.textContent);
   });
 
+  // Veille
+  if (typeof VEILLE !== "undefined") document.getElementById("veilleList").innerHTML = VEILLE.map(v =>
+    `<li><span class="vd">${esc(v.date)} · ${esc(v.source)}</span><a href="${esc(v.lien)}">${esc(v.titre)}</a><p>${esc(v.resume)}</p></li>`).join("");
+
   // Ouvre la fiche quand on clique sur un lien vers elle
   const openHash = () => {
     const d = document.getElementById(decodeURIComponent(location.hash.slice(1)));

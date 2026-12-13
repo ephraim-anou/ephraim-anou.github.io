@@ -225,15 +225,14 @@ const REALISATIONS = [
   {
     id: "veille-r",
     cadre: "Formation",
-    titre: "Veille technologique",
+    titre: "Veille technologique : l'IA dans le développement",
     lieu: "Toute la formation",
     periode: "2025 – 2027",
-    contexte: "Suivi régulier d'un sujet technique pour rester à jour (voir la section Veille).",
-    actions: ["Choix des sources et des outils", "Synthèse régulière des articles"],
-    technos: ["Flux RSS", "Alertes"],
-    productions: [],
-    comp: [5],
-    todo: true
+    contexte: "Suivi régulier de l'arrivée des assistants et agents de code dans le métier de développeur (voir la section Veille).",
+    actions: ["Choix des sources : blogs de recherche, newsletters, enquêtes auprès des développeurs", "Mise en place des outils : flux RSS dans Feedly, alertes Google", "Synthèse des articles marquants, datés et résumés"],
+    technos: ["Feedly", "Google Alertes", "Newsletters"],
+    productions: [{ nom: "Section Veille du portfolio", lien: "#veille" }],
+    comp: [5]
   },
 
   // ---------------- STAGE 2 ----------------
@@ -267,4 +266,12 @@ const PHOTOS_STAGE1 = [
   { src: "img/preparation-postes.jpg", legende: "Préparation de plusieurs postes en parallèle" },
   { src: "img/poste-actongroup.jpg", legende: "Nouveau HP ProBook étiqueté, prêt à être remis" },
   { src: "img/configuration-poste.jpg", legende: "Configuration du compte local avant la remise", large: true }
+];
+
+// Veille technologique : ajoute les nouveaux articles en haut de la liste.
+const VEILLE = [
+  { date: "26/08/2026", source: "JetBrains Research", titre: "How much code do developers really let agents write?", lien: "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/", resume: "Environ 22 % des développeurs font écrire plus de 80 % de leur code par des agents ; la plupart restent entre les deux." },
+  { date: "18/08/2026", source: "JetBrains Research", titre: "AI Coding Agents: Adoption Trends", lien: "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/", resume: "Enquête auprès de plus de 15 000 développeurs : 90 % utilisent des agents de code chaque semaine, 68 % chaque jour." },
+  { date: "Février 2026", source: "The Pragmatic Engineer", titre: "AI Tooling for Software Engineers in 2026", lien: "https://newsletter.pragmaticengineer.com/p/ai-tooling-2026", resume: "55 % des développeurs interrogés utilisent régulièrement des agents d'IA." },
+  { date: "Janvier 2026", source: "Sonar", titre: "State of Code Developer Survey", lien: "https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding/", resume: "L'IA représente 42 % du code validé, mais 96 % des développeurs ne font pas entièrement confiance au code qu'elle génère." }
 ];
