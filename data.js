@@ -154,51 +154,6 @@ const REALISATIONS = [
     comp: [4]
   },
   {
-    id: "infra-virtu",
-    cadre: "Formation",
-    titre: "Infrastructure de serveurs virtualisée",
-    lieu: "Travaux pratiques BTS SIO",
-    periode: "2025 – 2026",
-    contexte: "À compléter : contexte du TP (organisation fictive, besoin).",
-    actions: [
-      "Installation et configuration de serveurs Windows Server et Linux sur machines virtuelles",
-      "Gestion des droits utilisateurs, politiques réseau et sécurisation des accès"
-    ],
-    technos: ["Windows Server", "Linux", "Virtualisation"],
-    productions: [],
-    comp: [0, 4],
-    todo: true
-  },
-  {
-    id: "app-donnees",
-    cadre: "Formation",
-    titre: "Application de gestion de données",
-    lieu: "Projet BTS SIO",
-    periode: "2025 – 2026",
-    contexte: "À compléter : à quoi sert l'application et pour qui.",
-    actions: [
-      "Interfaces utilisateur reliées à une base de données relationnelle",
-      "Tests et débogage en conditions réelles d'utilisation"
-    ],
-    technos: ["Python", "SQL"],
-    productions: [],
-    comp: [4],
-    todo: true
-  },
-  {
-    id: "sites-web",
-    cadre: "Formation",
-    titre: "Sites web responsives",
-    lieu: "Projets BTS SIO",
-    periode: "2025 – 2026",
-    contexte: "À compléter : quels sites, pour quelle organisation (même fictive).",
-    actions: ["Intégration de pages responsives", "Travail en équipe sur GitHub"],
-    technos: ["HTML", "CSS", "Git", "GitHub"],
-    productions: [],
-    comp: [2],
-    todo: true
-  },
-  {
     id: "autoloc",
     cadre: "Formation",
     titre: "Projet AutoLoc – modélisation et architecture N-tiers",
